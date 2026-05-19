@@ -1,0 +1,85 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# prisma
+/prisma/dev.db
+/prisma/dev.db-journal
+
+# database
+*.sqlite
+*.sqlite3
+
+# coverage
+/coverage
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# temporary files
+*.tmp
+*.temp
+
+# cache
+.cache/
+.turbo/
+
+# vercel
+.vercel/
+
+# uploads/generated files
+/uploads/
+/public/uploads/
+
+# package managers
+.pnp
+.pnp.js
+
+# lock files (optional - keep if team project)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# local config
+*.local
+
+# test output
+/test-results/
+/playwright-report/
+
+# eslint
+.eslintcache
+
+# misc
+*.log
